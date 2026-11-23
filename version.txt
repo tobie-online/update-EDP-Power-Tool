@@ -1,11 +1,11 @@
 #edp-power-tool-update 1
-version=8.4.8.0
-datei=EDP Power Tool 8.4.8.exe
-sha256=62b87e39c2a8e82b039e217694e7c6358ba39f9c71a4170e52e44c0ec7d098db
-groesse=4200960
-datum=22.11.2026
-hinweise=Zuletzt genutzte Dateien werden als Kopie gespeichert und beim nächsten Start wieder verwendet (je Datei nur eine Kopie).\nInstallation wahlweise nur für mich oder für alle Benutzer des Rechners, wechselbar unter Einstellungen.\nDas Programm läuft nur noch installiert, auch über die Kommandozeile.
-gueltig_bis=2027-05-21
-setup=EDP Power Tool Setup 8.4.8.exe
-setup_sha256=82132b8007200ef4f48ccdf58084c1f91d8bdc246bed32c8d9e73b29d6343255
-setup_groesse=5275795
+version=8.4.9.0
+datei=EDP Power Tool 8.4.9.exe
+sha256=cb7095ff264f37ef6f80e45087328be3ce1d152fe7e18a087f62441ad568e0b8
+groesse=2915840
+datum=23.11.2026
+hinweise=Update-Suche bei jedem Start, neue Updates werden sofort gefunden. Einstellungen passen bei hoher Skalierung auf den Bildschirm. Anleitung gekürzt (12 statt 48 Seiten). Setup räumt alte Deinstallationsdateien auf.
+gueltig_bis=2027-05-22
+setup=EDP Power Tool Setup 8.4.9.exe
+setup_sha256=f7236fd73795b86fc4f9336f746d81322539a81940feff822590a98c23cee868
+setup_groesse=4527631
