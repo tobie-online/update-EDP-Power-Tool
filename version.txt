@@ -1,11 +1,11 @@
 #edp-power-tool-update 1
-version=8.4.9.0
-datei=EDP Power Tool 8.4.9.exe
-sha256=cb7095ff264f37ef6f80e45087328be3ce1d152fe7e18a087f62441ad568e0b8
-groesse=2915840
+version=8.4.10.0
+datei=EDP Power Tool 8.4.10.exe
+sha256=3400c758d8c94c2d6e7e213d4563ac82c32bcc3461ba053ab639efe465da007d
+groesse=2918400
 datum=23.11.2026
-hinweise=Update-Suche bei jedem Start, neue Updates werden sofort gefunden. Einstellungen passen bei hoher Skalierung auf den Bildschirm. Anleitung gekürzt (12 statt 48 Seiten). Setup räumt alte Deinstallationsdateien auf.
+hinweise=Zielordner: Wird er nach dem Start angelegt, verbunden oder erneut gewählt, ist Alles erzeugen sofort bereit.
 gueltig_bis=2027-05-22
-setup=EDP Power Tool Setup 8.4.9.exe
-setup_sha256=f7236fd73795b86fc4f9336f746d81322539a81940feff822590a98c23cee868
-setup_groesse=4527631
+setup=EDP Power Tool Setup 8.4.10.exe
+setup_sha256=136bc3d1699e4673e06c0fa73945ab3c4c88b7e2ff26bd2433b81c78c063bc9d
+setup_groesse=4528797
