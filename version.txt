@@ -1,11 +1,11 @@
 #edp-power-tool-update 1
-version=8.4.10.0
-datei=EDP Power Tool 8.4.10.exe
-sha256=3400c758d8c94c2d6e7e213d4563ac82c32bcc3461ba053ab639efe465da007d
-groesse=2918400
-datum=23.11.2026
-hinweise=Zielordner: Wird er nach dem Start angelegt, verbunden oder erneut gewählt, ist Alles erzeugen sofort bereit.
-gueltig_bis=2027-05-22
-setup=EDP Power Tool Setup 8.4.10.exe
-setup_sha256=136bc3d1699e4673e06c0fa73945ab3c4c88b7e2ff26bd2433b81c78c063bc9d
-setup_groesse=4528797
+version=8.4.11.0
+datei=EDP Power Tool 8.4.11.exe
+sha256=d93637c50807fdadbf8a9ef3f770817ab625ce0c2014e69aa90fce2feabcca84
+groesse=2958848
+datum=20.12.2026
+hinweise=Traccar: Neue Seite Geräte & QR-Codes mit Liste, Suche und Live-Status. Anlegen und Bearbeiten in einem Fenster (Gruppe, Rufname, OPTA), Gruppe für mehrere Geräte, Rechtsklick-Menü.
+gueltig_bis=2027-06-18
+setup=EDP Power Tool Setup 8.4.11.exe
+setup_sha256=34dfec481b97529c620f33f5e8f4e5be4ccc2964e5b34b6d58725097f64c4c4b
+setup_groesse=4553036
